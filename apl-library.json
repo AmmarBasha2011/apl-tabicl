@@ -3,7 +3,7 @@
  "package": "tabicl",
  "version": "1.0.0",
  "title": "مكتبة tabicl للغة APL",
- "description": "مكتبة tabicl للغة APL. كلمات عربية للغة APL تلف حزمة tabicl.",
+ "description": "نموذج أساسي جدولي بأسماء عربية: الاستدلال والتدريب المسبق.",
  "entry": "tabicl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
